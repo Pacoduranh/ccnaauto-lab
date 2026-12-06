@@ -1,0 +1,14 @@
+# ccnaauto: CCNA Automation (200-901) study lab
+# Grows week by week: sw1 (cEOS) and r1/r2 (Cat8000v) join when their images exist.
+name: ccnaauto
+
+mgmt:
+  network: ccnaauto-mgmt
+  ipv4-subnet: 172.30.30.0/24
+
+topology:
+  nodes:
+    httpbin:
+      kind: linux
+      image: mccutchen/go-httpbin
+      mgmt-ipv4: 172.30.30.10
